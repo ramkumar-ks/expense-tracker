@@ -113,7 +113,7 @@ class EmailSend(APIView):
 
             try:
                 email = EmailMessage(subject="Expenses Report", body="Attached is your expenses report in CSV format.",
-                                     from_email="ramkumarks421@gmail.com", to=["ramkumarks2001@gmail.com"])
+                                     from_email="from@gmail.com", to=["to@gmail.com"])
                 email.attach(file_name, csv_file.getvalue(), "text/csv") # Send email
                 email.send()
             except Exception as e:
